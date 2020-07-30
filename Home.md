@@ -1,1 +1,1 @@
-Welcome to the ecclesia wiki!
+Notes about roadmap, competition, and etc.
