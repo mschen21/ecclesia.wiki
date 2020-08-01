@@ -11,6 +11,3 @@
 # Questions
 * In general, how is ecclesia different than the typical volunteer management feature of most ChMSes?
 * Will people want to share prayer items beyond their own small group?
-
-# Onboarding
-* Send a [short email](https://www.gkogan.co/blog/increase-reply-rates/)
