@@ -11,3 +11,8 @@
 # Questions
 * In general, how is ecclesia different than the typical volunteer management feature of most ChMSes?
 * Will people want to share prayer items beyond their own small group?
+
+# Alternative Names
+* Love One Another: loveoneanother.app, loveoneandanother.com, loveoneanother.io, loveoneanother.club, 
+* One Another: oneanother.live, oneanother.xyz, 
+* Another: another.cc
